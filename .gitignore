@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode: per-user state and build output
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+DerivedData-*/
+build/
+.build/
+.swiftpm/
+*.xcresult
+*.moved-aside
+*.hmap
+*.dSYM
+*.dSYM.zip
+
+# App packages and archives
+*.ipa
+*.xcarchive
+Payload/
+
+# Signing: never commit these
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.cer
+*.certSigningRequest
+*.key
+*.pem
+*.mobiledevicepairing
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+secrets/
+Secrets.xcconfig
+*.local.xcconfig
+
+# Workout data exported from the app
+*Backup*.json
+
+# Scratch files
+*.log
+*.tmp
+*.orig
+*.swp
+*~
